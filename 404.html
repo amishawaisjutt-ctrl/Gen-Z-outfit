@@ -661,11 +661,11 @@
             lex items-center justify-center rounded-full shrink-0" aria-label="Close search"> -->
           <button id="search-close"
             class="text-black/50 hover:text-black w-9 h-9 flex items-center justify-center rounded-full shrink-0"
-            aria-label="Close search"></button>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <line x1="18" y1="6" x2="6" y2="18" />
-            <line x1="6" y1="6" x2="18" y2="18" />
-          </svg>
+            aria-label="Close search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
           </button>
         </div>
         <div id="search-results" class="mt-4 max-h-[60vh] overflow-y-auto" aria-live="polite"></div>
@@ -725,7 +725,7 @@
             aria-hidden="true">
             <path d="M20 2 L36 11 V29 L20 38 L4 29 V11 Z" stroke="currentColor" stroke-width="2" />
           </svg>
-          <span class="font-display text-xl font-semibold">YOURBRAND</span>
+          <span class="font-display text-xl font-semibold">GEN_Z OUTFIT</span>
         </div>
         <p class="text-sm text-white/60 max-w-xs">Modern, elevated essentials for people who move fast and dress with
           intention.</p>
@@ -772,7 +772,7 @@
       </div>
     </div>
     <div class="border-t border-white/10 py-5 text-center text-xs text-white/40">
-      &copy; <span id="footer-year"></span> YOURBRAND. All rights reserved. This is a frontend demo store — no real
+      &copy; <span id="footer-year"></span> GEN_Z OUTFIT. All rights reserved. This is a frontend demo store — no real
       transactions occur.
     </div>
   </footer>
@@ -796,7 +796,7 @@
       const stripBase = p => p.startsWith(BASE) ? (p.slice(BASE.length) || '/') : p;
       const CONFIG = {
 
-        brand: 'YOURBRAND',
+        brand: 'GEN_Z OUTFIT',
         currency: 'PKR',
         freeShippingThreshold: 10000,
         flatShippingFee: 250,
@@ -850,6 +850,7 @@
         { id: 'SHO-001', name: 'Coral Runner Sneakers', category: 'shoes', price: 8499, oldPrice: 9999, rating: 4.7, reviews: 203, image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80', description: 'Lightweight running-inspired sneakers with a responsive foam sole and breathable knit upper.', colors: ['Coral', 'White'], sizes: ['7', '8', '9', '10', '11'], featured: true, trending: true, stock: 24, keywords: ['sneaker', 'runner', 'coral'] },
         { id: 'SHO-002', name: 'Red Leather Chelsea Boots', category: 'shoes', price: 13999, rating: 4.8, reviews: 77, image: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&q=80', description: 'Hand-finished leather Chelsea boots with an elastic gusset and a stacked leather heel.', colors: ['Oxblood'], sizes: ['7', '8', '9', '10', '11', '12'], featured: true, trending: false, stock: 7, keywords: ['chelsea', 'boots', 'leather'] },
         { id: 'SHO-003', name: 'Classic Low-Top Sneakers', category: 'shoes', price: 6999, oldPrice: 7999, rating: 4.5, reviews: 150, image: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80', description: 'Timeless canvas low-tops in a coral trim, styled for everyday wear from day one.', colors: ['White', 'Coral'], sizes: ['6', '7', '8', '9', '10'], featured: false, trending: true, stock: 30, keywords: ['sneaker', 'lowtop', 'canvas'] },
+        { id: 'SHO-004', name: 'Suede Desert Boots', category: 'shoes', price: 9499, rating: 4.6, reviews: 52, image: '/Gen-Z-outfit/images/SHO-004.jpg', description: 'Soft suede desert boots on a crepe sole, built for comfort that lasts all day.', colors: ['Sand', 'Red'], sizes: ['7', '8', '9', '10', '11'], featured: false, trending: false, stock: 0, keywords: ['desert', 'suede', 'boots'] },
         { id: 'JKT-005', name: 'Quilted Puffer Vest', category: 'jackets', price: 5499, rating: 4.3, reviews: 64, image: '/Gen-Z-outfit/images/JKT-005.jpg', description: 'Lightweight quilted puffer vest with recycled fill, ideal for layering through transitional seasons.', colors: ['Black', 'Rust'], sizes: ['S', 'M', 'L'], featured: false, trending: false, stock: 15, keywords: ['puffer', 'vest', 'quilted'] }, { id: 'SHO-005', name: 'Performance Trail Shoes', category: 'shoes', price: 10999, oldPrice: 12499, rating: 4.7, reviews: 61, image: 'https://images.unsplash.com/photo-1585909695284-32d2985ac9c0?w=600&q=80', description: 'Grippy trail shoes with a coral overlay, engineered for off-road traction and support.', colors: ['Coral', 'Grey'], sizes: ['7', '8', '9', '10', '11', '12'], featured: true, trending: true, stock: 13, keywords: ['trail', 'performance', 'outdoor'] },
         { id: 'SHO-006', name: 'Formal Oxford Shoes', category: 'shoes', price: 11999, rating: 4.8, reviews: 34, image: 'https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=600&q=80', description: 'Polished leather oxfords with a cap toe, finished by hand for a formal edge.', colors: ['Oxblood', 'Black'], sizes: ['7', '8', '9', '10', '11'], featured: false, trending: false, stock: 9, keywords: ['oxford', 'formal', 'leather'] },
         { id: 'SHO-007', name: 'Slip-On Canvas Shoes', category: 'shoes', price: 4999, rating: 4.3, reviews: 88, image: 'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&q=80', description: 'Easy slip-on canvas shoes in coral with a cushioned footbed for effortless days.', colors: ['Coral'], sizes: ['6', '7', '8', '9', '10'], featured: false, trending: true, stock: 17, keywords: ['slipon', 'canvas', 'casual'] },
@@ -862,8 +863,7 @@
       ];
 
       // normalize invalid image url typo above defensively
-      PRODUCTS.forEach(p => { if (!p.image || p.image.indexOf('http') !== 0) { p.image = PLACEHOLDER_SVG(p.name, 30); } });
-
+      PRODUCTS.forEach(p => { if (!p.image) { p.image = PLACEHOLDER_SVG(p.name, 30); } });
       const MOCK_RECEIPTS = {
         'REC-1001': { receiptId: 'REC-1001', dispatchDate: '2026-08-10', estimatedDelivery: '2026-08-15', status: 'Delivered', delay: false },
         'REC-1002': { receiptId: 'REC-1002', dispatchDate: '2026-08-14', estimatedDelivery: '2026-08-19', status: 'Out for Delivery', delay: false },
@@ -1494,7 +1494,7 @@
           theme: 'bg-[var(--ink)] text-[#f7f4ee] gradient-move bg-[linear-gradient(120deg,#141213,#241f1a,#3a2c17,#141213)]',
           eyebrow: 'New Season · 2026 Edit',
           title: 'Elevated essentials, cut for how you actually move.',
-          sub: 'YOURBRAND blends editorial tailoring with everyday ease — jackets, shirts, pants, shoes and hand wear, made to last past one season.',
+          sub: 'GEN_Z OUTFIT blends editorial tailoring with everyday ease — jackets, shirts, pants, shoes and hand wear, made to last past one season.',
           shapes: `
       <div class="hero-shape float-anim w-72 h-72 bg-[#c9a24b] top-[-60px] right-[-60px]"></div>
       <div class="hero-shape float-anim w-56 h-56 bg-[#8a6a2f] bottom-[-40px] left-[10%]" style="animation-delay:-2s"></div>
@@ -1740,7 +1740,7 @@
   <div class="p-8 sm:p-10 text-center">
     <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-5 text-3xl">✓</div>
     <h2 class="font-display text-2xl font-semibold mb-1">Order Confirmed</h2>
-    <p class="text-black/50 mb-6 text-sm">This is a simulated demo order — thank you for testing YOURBRAND!</p>
+    <p class="text-black/50 mb-6 text-sm">This is a simulated demo order — thank you for testing GEN_Z OUTFIT!</p>
     <div class="card p-5 mb-6 text-left inline-block">
       <p class="text-xs uppercase tracking-wider text-black/45 mb-1">Receipt ID</p>
       <p class="font-display text-2xl font-semibold tracking-wide">${order.receiptId}</p>
@@ -1772,7 +1772,7 @@
         </ul>
       </div>
       <div class="rounded-2xl overflow-hidden shadow-md border border-[var(--line)]">
-        <iframe src="${MAP_EMBED}" width="100%" height="320" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="YOURBRAND location — Maraghzar Colony, Lahore, Pakistan"></iframe>
+        <iframe src="${MAP_EMBED}" width="100%" height="320" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="GEN_Z OUTFIT location — Maraghzar Colony, Lahore, Pakistan"></iframe>
       </div>
     </div>
     <div class="card p-6 sm:p-8">
@@ -1905,7 +1905,7 @@
       <div class="space-y-3">
         ${[
             ['How long does demo shipping take?', 'Simulated delivery estimates typically show 3–7 days from dispatch, visible on the tracking page.'],
-            ['Is this a real store?', 'No — YOURBRAND is a frontend demo. Checkout, tracking and returns are simulated locally in your browser using localStorage.'],
+            ['Is this a real store?', 'No — GEN_Z OUTFIT is a frontend demo. Checkout, tracking and returns are simulated locally in your browser using localStorage.'],
             ['How do I return an item?', 'Use the Return Portal above with your receipt ID and reason — it creates a local demo return request.'],
             ['Can I change my order after checkout?', 'Since this is a demo, orders are stored locally and can be cleared via the cart. There is no live order-management backend.'],
           ].map(([q, a], i) => `
@@ -1993,12 +1993,12 @@
           ['Zara M.', 'Loved how the site felt — fast, clean, no clutter. Demo testimonial, not a verified review.'],
         ];
         return `
-  ${pageHero({ theme: 'bg-gradient-to-br from-[#f7ecd2] via-[#eddca0] to-[#d8b869] text-[#3a2c10]', eyebrow: 'Our Story', title: 'Made with intention, worn with confidence.', sub: 'YOURBRAND started as a small tailoring studio experiment in 2021 and grew into a considered wardrobe brand.' })}
+  ${pageHero({ theme: 'bg-gradient-to-br from-[#f7ecd2] via-[#eddca0] to-[#d8b869] text-[#3a2c10]', eyebrow: 'Our Story', title: 'Made with intention, worn with confidence.', sub: 'GEN_Z OUTFIT started as a small tailoring studio experiment in 2021 and grew into a considered wardrobe brand.' })}
   <section class="max-w-5xl mx-auto px-6 py-16 space-y-14">
     <div class="grid sm:grid-cols-2 gap-8">
       <div>
         <h2 class="font-display text-2xl font-semibold mb-2">Our Beginning</h2>
-        <p class="text-sm text-black/60 leading-relaxed">Two friends, a rented sewing floor, and a single bomber jacket pattern — that's where YOURBRAND began, driven by frustration with fast fashion's disposability.</p>
+        <p class="text-sm text-black/60 leading-relaxed">Two friends, a rented sewing floor, and a single bomber jacket pattern — that's where GEN_Z OUTFIT began, driven by frustration with fast fashion's disposability.</p>
       </div>
       <div>
         <h2 class="font-display text-2xl font-semibold mb-2">Our Craft</h2>

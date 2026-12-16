@@ -661,11 +661,11 @@
             lex items-center justify-center rounded-full shrink-0" aria-label="Close search"> -->
           <button id="search-close"
             class="text-black/50 hover:text-black w-9 h-9 flex items-center justify-center rounded-full shrink-0"
-            aria-label="Close search"></button>
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-            <line x1="18" y1="6" x2="6" y2="18" />
-            <line x1="6" y1="6" x2="18" y2="18" />
-          </svg>
+            aria-label="Close search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
           </button>
         </div>
         <div id="search-results" class="mt-4 max-h-[60vh] overflow-y-auto" aria-live="polite"></div>
@@ -725,7 +725,7 @@
             aria-hidden="true">
             <path d="M20 2 L36 11 V29 L20 38 L4 29 V11 Z" stroke="currentColor" stroke-width="2" />
           </svg>
-          <span class="font-display text-xl font-semibold">YOURBRAND</span>
+          <span class="font-display text-xl font-semibold">GEN_Z OUTFIT</span>
         </div>
         <p class="text-sm text-white/60 max-w-xs">Modern, elevated essentials for people who move fast and dress with
           intention.</p>
@@ -772,7 +772,7 @@
       </div>
     </div>
     <div class="border-t border-white/10 py-5 text-center text-xs text-white/40">
-      &copy; <span id="footer-year"></span> YOURBRAND. All rights reserved. This is a frontend demo store — no real
+      &copy; <span id="footer-year"></span> GEN_Z OUTFIT. All rights reserved. This is a frontend demo store — no real
       transactions occur.
     </div>
   </footer>
@@ -796,7 +796,7 @@
       const stripBase = p => p.startsWith(BASE) ? (p.slice(BASE.length) || '/') : p;
       const CONFIG = {
 
-        brand: 'YOURBRAND',
+        brand: 'GEN_Z OUTFIT',
         currency: 'PKR',
         freeShippingThreshold: 10000,
         flatShippingFee: 250,
@@ -825,8 +825,7 @@
         { id: 'JKT-002', name: 'Charcoal Wool Overcoat', category: 'jackets', price: 15999, oldPrice: 18999, rating: 4.9, reviews: 88, image: 'https://images.unsplash.com/photo-1544022613-e87ca75a784a?w=600&q=80', description: 'Tailored wool-blend overcoat with a structured shoulder and full canvas construction for a sharp silhouette.', colors: ['Charcoal'], sizes: ['S', 'M', 'L', 'XL', 'XXL'], featured: true, trending: false, stock: 6, keywords: ['overcoat', 'wool', 'formal', 'winter'] },
         { id: 'JKT-003', name: 'Denim Trucker Jacket', category: 'jackets', price: 6499, rating: 4.5, reviews: 210, image: 'https://images.unsplash.com/photo-1601333144130-8cbb312386b6?w=600&q=80', description: 'Classic rigid denim trucker with contrast stitching, built to soften and fade beautifully with wear.', colors: ['Indigo', 'Black'], sizes: ['S', 'M', 'L', 'XL'], featured: false, trending: true, stock: 20, keywords: ['denim', 'trucker', 'casual'] },
         { id: 'JKT-004', name: 'Amber Suede Field Jacket', category: 'jackets', price: 12999, oldPrice: 14499, rating: 4.7, reviews: 56, image: 'https://images.unsplash.com/photo-1544923246-77307dd654cb?w=600&q=80', description: 'Genuine suede field jacket in a warm amber tone with brass hardware and four utility pockets.', colors: ['Amber'], sizes: ['M', 'L', 'XL'], featured: true, trending: true, stock: 4, keywords: ['suede', 'field', 'amber'] },
-        { id: 'JKT-005', name: 'Quilted Puffer Vest', category: 'jackets', price: 5499, rating: 4.3, reviews: 64, image: 'https://images.unsplash.com/photo-1547949003-9792a18a2645?w=600&q=80', description: 'Lightweight quilted puffer vest with recycled fill, ideal for layering through transitional seasons.', colors: ['Black', 'Rust'], sizes: ['S', 'M', 'L'], featured: false, trending: false, stock: 15, keywords: ['puffer', 'vest', 'quilted'] },
-        { id: 'JKT-006', name: 'Technical Windbreaker', category: 'jackets', price: 8999, rating: 4.6, reviews: 37, image: 'https://images.unsplash.com/photo-1516826957135-700dedea698c?w=600&q=80', description: 'Packable technical windbreaker with taped seams and adjustable hood for unpredictable weather.', colors: ['Charcoal', 'Amber'], sizes: ['S', 'M', 'L', 'XL'], featured: false, trending: true, stock: 0, keywords: ['windbreaker', 'technical', 'rain'] },
+        { id: 'HND-005', name: 'Cashmere Blend Gloves', category: 'hand-wear', price: 4499, oldPrice: 5299, rating: 4.8, reviews: 23, image: '/Gen-Z-outfit/images/HND-005.jpg', description: 'Featherlight cashmere-blend gloves offering premium warmth without the bulk.', colors: ['Emerald'], sizes: ['S', 'M', 'L'], featured: true, trending: false, stock: 5, keywords: ['cashmere', 'luxury', 'gloves'] }, { id: 'JKT-006', name: 'Technical Windbreaker', category: 'jackets', price: 8999, rating: 4.6, reviews: 37, image: 'https://images.unsplash.com/photo-1516826957135-700dedea698c?w=600&q=80', description: 'Packable technical windbreaker with taped seams and adjustable hood for unpredictable weather.', colors: ['Charcoal', 'Amber'], sizes: ['S', 'M', 'L', 'XL'], featured: false, trending: true, stock: 0, keywords: ['windbreaker', 'technical', 'rain'] },
         { id: 'JKT-007', name: 'Leather Biker Jacket', category: 'jackets', price: 21999, oldPrice: 24999, rating: 4.9, reviews: 41, image: 'https://images.unsplash.com/photo-1520975954732-35dd22299614?w=600&q=80', description: 'Full-grain leather biker jacket with asymmetric zip and quilted shoulder panels for an edge-forward look.', colors: ['Black'], sizes: ['S', 'M', 'L', 'XL'], featured: true, trending: false, stock: 3, keywords: ['leather', 'biker', 'moto'] },
 
         // SHIRTS
@@ -834,7 +833,7 @@
         { id: 'SHT-002', name: 'Cyan Linen Resort Shirt', category: 'shirts', price: 2999, rating: 4.4, reviews: 73, image: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80', description: 'Airy linen-blend resort shirt in cyan, cut with a relaxed camp collar for warm-weather ease.', colors: ['Cyan'], sizes: ['M', 'L', 'XL'], featured: false, trending: true, stock: 18, keywords: ['linen', 'resort', 'summer'] },
         { id: 'SHT-003', name: 'Slim Fit Dress Shirt', category: 'shirts', price: 4199, oldPrice: 4999, rating: 4.6, reviews: 112, image: 'https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=600&q=80', description: 'Non-iron slim fit dress shirt with a spread collar, built for long days at the office or beyond.', colors: ['White', 'Blue'], sizes: ['S', 'M', 'L', 'XL', 'XXL'], featured: true, trending: false, stock: 9, keywords: ['dress', 'formal', 'slimfit'] },
         { id: 'SHT-004', name: 'Flannel Check Overshirt', category: 'shirts', price: 3799, rating: 4.5, reviews: 64, image: 'https://images.unsplash.com/photo-1614251055880-ee96e4803393?w=600&q=80', description: 'Brushed flannel overshirt in a blue check, heavy enough to wear as a light layer on its own.', colors: ['Blue Check'], sizes: ['S', 'M', 'L', 'XL'], featured: false, trending: false, stock: 14, keywords: ['flannel', 'check', 'overshirt'] },
-        { id: 'SHT-005', name: 'Cotton Poplin Shirt', category: 'shirts', price: 2799, oldPrice: 3299, rating: 4.2, reviews: 48, image: 'https://images.unsplash.com/photo-1596957327039-51c5d3253d5c?w=600&q=80', description: 'Crisp cotton poplin shirt with a smooth finish that keeps its shape wear after wear.', colors: ['Sky Blue', 'White'], sizes: ['S', 'M', 'L'], featured: false, trending: true, stock: 22, keywords: ['poplin', 'cotton', 'casual'] },
+        { id: 'SHT-005', name: 'Cotton Poplin Shirt', category: 'shirts', price: 2799, oldPrice: 3299, rating: 4.2, reviews: 48, image: '/Gen-Z-outfit/images/SHT-005.jpg', description: 'Crisp cotton poplin shirt with a smooth finish that keeps its shape wear after wear.', colors: ['Sky Blue', 'White'], sizes: ['S', 'M', 'L'], featured: false, trending: true, stock: 22, keywords: ['poplin', 'cotton', 'casual'] },
         { id: 'SHT-006', name: 'Denim Chambray Shirt', category: 'shirts', price: 3299, rating: 4.5, reviews: 39, image: 'https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80', description: 'Soft chambray shirt with a faded denim character, perfect layered open over a tee.', colors: ['Light Blue'], sizes: ['M', 'L', 'XL'], featured: false, trending: false, stock: 0, keywords: ['chambray', 'denim', 'layer'] },
         { id: 'SHT-007', name: 'Micro-Check Business Shirt', category: 'shirts', price: 3999, rating: 4.6, reviews: 27, image: 'https://images.unsplash.com/photo-1626497764746-6dc36546b388?w=600&q=80', description: 'Subtle micro-check business shirt woven from performance cotton for all-day breathability.', colors: ['Blue', 'Cyan'], sizes: ['S', 'M', 'L', 'XL'], featured: true, trending: false, stock: 11, keywords: ['business', 'check', 'office'] },
 
@@ -851,24 +850,20 @@
         { id: 'SHO-001', name: 'Coral Runner Sneakers', category: 'shoes', price: 8499, oldPrice: 9999, rating: 4.7, reviews: 203, image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80', description: 'Lightweight running-inspired sneakers with a responsive foam sole and breathable knit upper.', colors: ['Coral', 'White'], sizes: ['7', '8', '9', '10', '11'], featured: true, trending: true, stock: 24, keywords: ['sneaker', 'runner', 'coral'] },
         { id: 'SHO-002', name: 'Red Leather Chelsea Boots', category: 'shoes', price: 13999, rating: 4.8, reviews: 77, image: 'https://images.unsplash.com/photo-1608256246200-53e635b5b65f?w=600&q=80', description: 'Hand-finished leather Chelsea boots with an elastic gusset and a stacked leather heel.', colors: ['Oxblood'], sizes: ['7', '8', '9', '10', '11', '12'], featured: true, trending: false, stock: 7, keywords: ['chelsea', 'boots', 'leather'] },
         { id: 'SHO-003', name: 'Classic Low-Top Sneakers', category: 'shoes', price: 6999, oldPrice: 7999, rating: 4.5, reviews: 150, image: 'https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80', description: 'Timeless canvas low-tops in a coral trim, styled for everyday wear from day one.', colors: ['White', 'Coral'], sizes: ['6', '7', '8', '9', '10'], featured: false, trending: true, stock: 30, keywords: ['sneaker', 'lowtop', 'canvas'] },
-        { id: 'SHO-004', name: 'Suede Desert Boots', category: 'shoes', price: 9499, rating: 4.6, reviews: 52, image: 'https://images.unsplash.com/photo-1638247025967-b4e6b45baf20?w=600&q=80', description: 'Soft suede desert boots on a crepe sole, built for comfort that lasts all day.', colors: ['Sand', 'Red'], sizes: ['7', '8', '9', '10', '11'], featured: false, trending: false, stock: 0, keywords: ['desert', 'suede', 'boots'] },
-        { id: 'SHO-005', name: 'Performance Trail Shoes', category: 'shoes', price: 10999, oldPrice: 12499, rating: 4.7, reviews: 61, image: 'https://images.unsplash.com/photo-1585909695284-32d2985ac9c0?w=600&q=80', description: 'Grippy trail shoes with a coral overlay, engineered for off-road traction and support.', colors: ['Coral', 'Grey'], sizes: ['7', '8', '9', '10', '11', '12'], featured: true, trending: true, stock: 13, keywords: ['trail', 'performance', 'outdoor'] },
+        { id: 'SHO-004', name: 'Suede Desert Boots', category: 'shoes', price: 9499, rating: 4.6, reviews: 52, image: '/Gen-Z-outfit/images/SHO-004.jpg', description: 'Soft suede desert boots on a crepe sole, built for comfort that lasts all day.', colors: ['Sand', 'Red'], sizes: ['7', '8', '9', '10', '11'], featured: false, trending: false, stock: 0, keywords: ['desert', 'suede', 'boots'] },
+        { id: 'JKT-005', name: 'Quilted Puffer Vest', category: 'jackets', price: 5499, rating: 4.3, reviews: 64, image: '/Gen-Z-outfit/images/JKT-005.jpg', description: 'Lightweight quilted puffer vest with recycled fill, ideal for layering through transitional seasons.', colors: ['Black', 'Rust'], sizes: ['S', 'M', 'L'], featured: false, trending: false, stock: 15, keywords: ['puffer', 'vest', 'quilted'] }, { id: 'SHO-005', name: 'Performance Trail Shoes', category: 'shoes', price: 10999, oldPrice: 12499, rating: 4.7, reviews: 61, image: 'https://images.unsplash.com/photo-1585909695284-32d2985ac9c0?w=600&q=80', description: 'Grippy trail shoes with a coral overlay, engineered for off-road traction and support.', colors: ['Coral', 'Grey'], sizes: ['7', '8', '9', '10', '11', '12'], featured: true, trending: true, stock: 13, keywords: ['trail', 'performance', 'outdoor'] },
         { id: 'SHO-006', name: 'Formal Oxford Shoes', category: 'shoes', price: 11999, rating: 4.8, reviews: 34, image: 'https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=600&q=80', description: 'Polished leather oxfords with a cap toe, finished by hand for a formal edge.', colors: ['Oxblood', 'Black'], sizes: ['7', '8', '9', '10', '11'], featured: false, trending: false, stock: 9, keywords: ['oxford', 'formal', 'leather'] },
         { id: 'SHO-007', name: 'Slip-On Canvas Shoes', category: 'shoes', price: 4999, rating: 4.3, reviews: 88, image: 'https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&q=80', description: 'Easy slip-on canvas shoes in coral with a cushioned footbed for effortless days.', colors: ['Coral'], sizes: ['6', '7', '8', '9', '10'], featured: false, trending: true, stock: 17, keywords: ['slipon', 'canvas', 'casual'] },
 
         // HAND WEAR
-        { id: 'HND-001', name: 'Emerald Leather Gloves', category: 'hand-wear', price: 2999, oldPrice: 3599, rating: 4.7, reviews: 58, image: 'https://images.unsplash.com/photo-1610902757572-5893ce264e33?w=600&q=80', description: 'Supple leather gloves lined with soft wool, finished in a rich emerald tone.', colors: ['Emerald'], sizes: ['S', 'M', 'L'], featured: true, trending: true, stock: 14, keywords: ['gloves', 'leather', 'emerald'] },
-        { id: 'HND-002', name: 'Teal Wool Knit Gloves', category: 'hand-wear', price: 1499, rating: 4.4, reviews: 92, image: 'https://images.unsplash.com/photo-1610494392068-13e0e9e5db4d?w=600&q=80', description: 'Ribbed wool-blend knit gloves with a touchscreen-friendly fingertip.', colors: ['Teal'], sizes: ['One Size'], featured: false, trending: true, stock: 40, keywords: ['knit', 'wool', 'teal'] },
-        { id: 'HND-003', name: 'Driving Gloves', category: 'hand-wear', price: 3499, oldPrice: 3999, rating: 4.6, reviews: 37, image: 'https://images.unsplash.com/photo-1520975916090-3105956dac38?w=600&q=80', description: 'Perforated leather driving gloves with an open back for a precise, breathable grip.', colors: ['Emerald', 'Black'], sizes: ['S', 'M', 'L', 'XL'], featured: false, trending: false, stock: 6, keywords: ['driving', 'leather', 'grip'] },
+        { id: 'HND-001', name: 'Emerald Leather Gloves', category: 'hand-wear', price: 2999, oldPrice: 3599, rating: 4.7, reviews: 58, image: '/Gen-Z-outfit/images/HND-001.jpg', description: 'Supple leather gloves lined with soft wool, finished in a rich emerald tone.', colors: ['Emerald'], sizes: ['S', 'M', 'L'], featured: true, trending: true, stock: 14, keywords: ['gloves', 'leather', 'emerald'] }, { id: 'HND-003', name: 'Driving Gloves', category: 'hand-wear', price: 3499, oldPrice: 3999, rating: 4.6, reviews: 37, image: 'https://images.unsplash.com/photo-1520975916090-3105956dac38?w=600&q=80', description: 'Perforated leather driving gloves with an open back for a precise, breathable grip.', colors: ['Emerald', 'Black'], sizes: ['S', 'M', 'L', 'XL'], featured: false, trending: false, stock: 6, keywords: ['driving', 'leather', 'grip'] },
         { id: 'HND-004', name: 'Insulated Winter Mittens', category: 'hand-wear', price: 2199, rating: 4.3, reviews: 44, image: 'https://images.unsplash.com/photo-1610901157620-340856d0a50f?w=600&q=80', description: 'Thermal-insulated mittens with a water-resistant shell for cold-weather commutes.', colors: ['Teal', 'Charcoal'], sizes: ['S/M', 'L/XL'], featured: false, trending: false, stock: 0, keywords: ['mittens', 'winter', 'insulated'] },
-        { id: 'HND-005', name: 'Cashmere Blend Gloves', category: 'hand-wear', price: 4499, oldPrice: 5299, rating: 4.8, reviews: 23, image: 'https://images.unsplash.com/photo-1610901561781-89f61bc9de4d?w=600&q=80', description: 'Featherlight cashmere-blend gloves offering premium warmth without the bulk.', colors: ['Emerald'], sizes: ['S', 'M', 'L'], featured: true, trending: false, stock: 5, keywords: ['cashmere', 'luxury', 'gloves'] },
-        { id: 'HND-006', name: 'Fingerless Tech Gloves', category: 'hand-wear', price: 1799, rating: 4.2, reviews: 66, image: 'https://images.unsplash.com/photo-1607346256330-dee7af15f7c5?w=600&q=80', description: 'Fingerless knit gloves designed for full dexterity while typing or riding.', colors: ['Teal', 'Grey'], sizes: ['One Size'], featured: false, trending: true, stock: 21, keywords: ['fingerless', 'tech', 'dexterity'] },
+        { id: 'HND-002', name: 'Teal Wool Knit Gloves', category: 'hand-wear', price: 1499, rating: 4.4, reviews: 92, image: '/Gen-Z-outfit/images/HND-002.jpg', description: 'Ribbed wool-blend knit gloves with a touchscreen-friendly fingertip.', colors: ['Teal'], sizes: ['One Size'], featured: false, trending: true, stock: 40, keywords: ['knit', 'wool', 'teal'] }, { id: 'HND-006', name: 'Fingerless Tech Gloves', category: 'hand-wear', price: 1799, rating: 4.2, reviews: 66, image: 'https://images.unsplash.com/photo-1607346256330-dee7af15f7c5?w=600&q=80', description: 'Fingerless knit gloves designed for full dexterity while typing or riding.', colors: ['Teal', 'Grey'], sizes: ['One Size'], featured: false, trending: true, stock: 21, keywords: ['fingerless', 'tech', 'dexterity'] },
         { id: 'HND-007', name: 'Waterproof Utility Gloves', category: 'hand-wear', price: 2599, rating: 4.5, reviews: 19, image: 'https://images.unsplash.com/photo-1618354691373-d851c5c3a990?w=600&q=80', description: 'Rugged waterproof gloves built for outdoor work with reinforced palm padding.', colors: ['Emerald', 'Black'], sizes: ['M', 'L', 'XL'], featured: false, trending: false, stock: 8, keywords: ['utility', 'waterproof', 'rugged'] },
       ];
 
       // normalize invalid image url typo above defensively
-      PRODUCTS.forEach(p => { if (!p.image || p.image.indexOf('http') !== 0) { p.image = PLACEHOLDER_SVG(p.name, 30); } });
-
+      PRODUCTS.forEach(p => { if (!p.image) { p.image = PLACEHOLDER_SVG(p.name, 30); } });
       const MOCK_RECEIPTS = {
         'REC-1001': { receiptId: 'REC-1001', dispatchDate: '2026-08-10', estimatedDelivery: '2026-08-15', status: 'Delivered', delay: false },
         'REC-1002': { receiptId: 'REC-1002', dispatchDate: '2026-08-14', estimatedDelivery: '2026-08-19', status: 'Out for Delivery', delay: false },
@@ -1499,7 +1494,7 @@
           theme: 'bg-[var(--ink)] text-[#f7f4ee] gradient-move bg-[linear-gradient(120deg,#141213,#241f1a,#3a2c17,#141213)]',
           eyebrow: 'New Season · 2026 Edit',
           title: 'Elevated essentials, cut for how you actually move.',
-          sub: 'YOURBRAND blends editorial tailoring with everyday ease — jackets, shirts, pants, shoes and hand wear, made to last past one season.',
+          sub: 'GEN_Z OUTFIT blends editorial tailoring with everyday ease — jackets, shirts, pants, shoes and hand wear, made to last past one season.',
           shapes: `
       <div class="hero-shape float-anim w-72 h-72 bg-[#c9a24b] top-[-60px] right-[-60px]"></div>
       <div class="hero-shape float-anim w-56 h-56 bg-[#8a6a2f] bottom-[-40px] left-[10%]" style="animation-delay:-2s"></div>
@@ -1745,7 +1740,7 @@
   <div class="p-8 sm:p-10 text-center">
     <div class="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto mb-5 text-3xl">✓</div>
     <h2 class="font-display text-2xl font-semibold mb-1">Order Confirmed</h2>
-    <p class="text-black/50 mb-6 text-sm">This is a simulated demo order — thank you for testing YOURBRAND!</p>
+    <p class="text-black/50 mb-6 text-sm">This is a simulated demo order — thank you for testing GEN_Z OUTFIT!</p>
     <div class="card p-5 mb-6 text-left inline-block">
       <p class="text-xs uppercase tracking-wider text-black/45 mb-1">Receipt ID</p>
       <p class="font-display text-2xl font-semibold tracking-wide">${order.receiptId}</p>
@@ -1777,7 +1772,7 @@
         </ul>
       </div>
       <div class="rounded-2xl overflow-hidden shadow-md border border-[var(--line)]">
-        <iframe src="${MAP_EMBED}" width="100%" height="320" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="YOURBRAND location — Maraghzar Colony, Lahore, Pakistan"></iframe>
+        <iframe src="${MAP_EMBED}" width="100%" height="320" style="border:0;display:block;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="GEN_Z OUTFIT location — Maraghzar Colony, Lahore, Pakistan"></iframe>
       </div>
     </div>
     <div class="card p-6 sm:p-8">
@@ -1910,7 +1905,7 @@
       <div class="space-y-3">
         ${[
             ['How long does demo shipping take?', 'Simulated delivery estimates typically show 3–7 days from dispatch, visible on the tracking page.'],
-            ['Is this a real store?', 'No — YOURBRAND is a frontend demo. Checkout, tracking and returns are simulated locally in your browser using localStorage.'],
+            ['Is this a real store?', 'No — GEN_Z OUTFIT is a frontend demo. Checkout, tracking and returns are simulated locally in your browser using localStorage.'],
             ['How do I return an item?', 'Use the Return Portal above with your receipt ID and reason — it creates a local demo return request.'],
             ['Can I change my order after checkout?', 'Since this is a demo, orders are stored locally and can be cleared via the cart. There is no live order-management backend.'],
           ].map(([q, a], i) => `
@@ -1998,12 +1993,12 @@
           ['Zara M.', 'Loved how the site felt — fast, clean, no clutter. Demo testimonial, not a verified review.'],
         ];
         return `
-  ${pageHero({ theme: 'bg-gradient-to-br from-[#f7ecd2] via-[#eddca0] to-[#d8b869] text-[#3a2c10]', eyebrow: 'Our Story', title: 'Made with intention, worn with confidence.', sub: 'YOURBRAND started as a small tailoring studio experiment in 2021 and grew into a considered wardrobe brand.' })}
+  ${pageHero({ theme: 'bg-gradient-to-br from-[#f7ecd2] via-[#eddca0] to-[#d8b869] text-[#3a2c10]', eyebrow: 'Our Story', title: 'Made with intention, worn with confidence.', sub: 'GEN_Z OUTFIT started as a small tailoring studio experiment in 2021 and grew into a considered wardrobe brand.' })}
   <section class="max-w-5xl mx-auto px-6 py-16 space-y-14">
     <div class="grid sm:grid-cols-2 gap-8">
       <div>
         <h2 class="font-display text-2xl font-semibold mb-2">Our Beginning</h2>
-        <p class="text-sm text-black/60 leading-relaxed">Two friends, a rented sewing floor, and a single bomber jacket pattern — that's where YOURBRAND began, driven by frustration with fast fashion's disposability.</p>
+        <p class="text-sm text-black/60 leading-relaxed">Two friends, a rented sewing floor, and a single bomber jacket pattern — that's where GEN_Z OUTFIT began, driven by frustration with fast fashion's disposability.</p>
       </div>
       <div>
         <h2 class="font-display text-2xl font-semibold mb-2">Our Craft</h2>
